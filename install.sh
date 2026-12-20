@@ -42,7 +42,14 @@ packages=(
     # gui
     rofi
     waybar
-    otf-font-awesome #icons
+
+    # fonts and stuff
+    otf-font-awesome
+    ttf-jetbrains-mono-nerd 
+    ttf-nerd-fonts-symbols
+    noto-fonts 
+    noto-fonts-emoji 
+    noto-fonts-extra
 
     # sound
     pipewire

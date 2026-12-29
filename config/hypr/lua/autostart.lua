@@ -16,6 +16,9 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("wl-paste --type image --watch cliphist store") -- Stores only image data
 
     hl.exec_cmd("wvkbd-mobintl -L 400 --hidden")
+
+    -- obs replay buffer
+    hl.exec_cmd("obs --profile Replay --scene Screen --minimize-to-tray --disable-shutdown-check --startreplaybuffer")
 end)
 
 -- restart waybar on config reload

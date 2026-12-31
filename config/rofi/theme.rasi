@@ -1,0 +1,86 @@
+* {
+    bg:         #1e1e2e;
+    bg-alt:     #313244;
+    fg:         #cdd6f4;
+    fg-dim:     #a6adc8;
+    accent:     #33ccff;
+    urgent:     #f38ba8;
+
+    background-color: transparent;
+    text-color:       @fg;
+    font:             "Sans 11";
+}
+
+window {
+    width:            50%;
+    background-color: @bg;
+    border:           2px;
+    border-color:     @accent;
+    border-radius:    8px;
+    padding:          12px;
+}
+
+mainbox {
+    spacing:  8px;
+    children: [ inputbar, listview ];
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius:    6px;
+    padding:          8px 12px;
+    spacing:          8px;
+    children:         [ prompt, entry ];
+}
+
+prompt {
+    text-color: @accent;
+}
+
+entry {
+    placeholder:       "Search...";
+    placeholder-color: @fg-dim;
+}
+
+listview {
+    lines:     10;
+    columns:   1;
+    spacing:   4px;
+    scrollbar: false;
+    border:    0px;
+}
+
+element {
+    padding:       8px 10px;
+    border-radius: 6px;
+    spacing:       10px;
+    children:      [ element-index, element-icon, element-text ];
+}
+
+element-index {
+    text-color:     @fg-dim;
+    vertical-align: 0.5;
+    width:          16px;
+}
+
+element selected.normal {
+    background-color: @bg-alt;
+    text-color:       @accent;
+}
+
+element selected.normal element-index {
+    text-color: @accent;
+}
+
+element-icon {
+    size: 22px;
+}
+
+element-text {
+    vertical-align: 0.5;
+    text-color:     inherit;
+}
+
+element urgent {
+    text-color: @urgent;
+}

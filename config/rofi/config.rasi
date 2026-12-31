@@ -1,7 +1,7 @@
 
 
 configuration {
-	modi: "drun,ssh,power:~/.config/rofi/power";
+	modi: "drun,ssh,power:~/.config/rofi/power.sh";
 	show-icons: true;
 	display-combi: "Applications";
 	combi-modi: "drun,ssh,power";

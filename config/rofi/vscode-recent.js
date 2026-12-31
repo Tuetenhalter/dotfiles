@@ -5,6 +5,9 @@ const path = require('path');
 const os = require('os');
 const { spawn } = require('child_process');
 
+const MAX_ITEMS = 20;
+const ICON = '/usr/share/pixmaps/vscode.png';
+
 const retv = process.env.ROFI_RETV;
 const home = os.homedir();
 const storageDir = path.join(home, '.config', 'Code', 'User', 'workspaceStorage');
@@ -56,8 +59,8 @@ if (retv === '0') {
 
   entries.sort((a, b) => b.mtime - a.mtime);
 
-  for (const { display, fullPath } of entries.slice(0, 10)) {
-    process.stdout.write(`${display}\0icon\x1fcode\x1finfo\x1f${fullPath}\n`);
+  for (const { display, fullPath } of entries.slice(0, MAX_ITEMS)) {
+    process.stdout.write(`code ${display}\0icon\x1f${ICON}\x1finfo\x1f${fullPath}\n`);
   }
 
   process.exit(0);

@@ -1,10 +1,10 @@
 
 
 configuration {
-	modi: "drun,ssh,power:~/.config/rofi/power.sh";
+	modi: "drun,vscode:~/.config/rofi/vscode.sh,ssh,power:~/.config/rofi/power.sh";
 	show-icons: true;
 	display-combi: "Applications";
-	combi-modi: "drun,ssh,power";
+	combi-modi: "drun,vscode,ssh,power";
 	combi-display-format: "{text}";
 	kb-select-1: "Control+1";
 	kb-select-2: "Control+2";

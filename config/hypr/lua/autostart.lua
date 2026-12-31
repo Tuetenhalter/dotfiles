@@ -4,7 +4,7 @@
 
 -- exec-once: runs only when Hyprland starts
 hl.on("hyprland.start", function()
-    hl.exec_cmd("discord --start-minimized", { workspace = "10 silent" })
+    hl.exec_cmd("discord --start-minimized") -- { workspace = "10 silent" }
     -- hl.exec_cmd("firefox")
 
     hl.exec_cmd("systemctl --user start hyprpolkitagent")

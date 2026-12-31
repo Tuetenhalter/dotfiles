@@ -40,3 +40,6 @@ rsync -av --exclude 'hypr/hyprland/monitors.conf' --exclude 'hypr/lua/monitors.l
 
 echo "Reload Hyprland"
 hyprctl reload
+
+echo "kill dunst"
+killall dunst

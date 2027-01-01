@@ -42,9 +42,9 @@ hl.window_rule({
     workspace = "2",
 })
 
--- hl.window_rule({
---     name  = "Steam",
---     match = { class = "steam" },
---
---     float = false,
--- })
+hl.window_rule({
+    name  = "Steam Games",
+    match = { class = "steam_app_.*$" },
+
+    workspace = "2 silent"
+})

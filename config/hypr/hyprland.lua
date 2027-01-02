@@ -5,9 +5,9 @@
 -- Wiki: https://wiki.hypr.land/Configuring/Start/
 
 -- Modules (lua/*.lua, resolved relative to ~/.config/hypr/)
-require("lua.monitors")
-require("lua.autostart")
-require("lua.env")
-require("lua.settings")
-require("lua.keybinds")
-require("lua.rules")
+require("hyprland.monitors")
+require("hyprland.autostart")
+require("hyprland.env")
+require("hyprland.settings")
+require("hyprland.keybinds")
+require("hyprland.rules")

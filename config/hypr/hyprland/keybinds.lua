@@ -2,7 +2,7 @@
 --- KEYBINDINGS ---
 -------------------
 
-local v = require("lua.vars")
+local v = require("hyprland.vars")
 local mainMod = v.mainMod
 
 local function exec(cmd) return hl.dsp.exec_cmd(cmd) end
